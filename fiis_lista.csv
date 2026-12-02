@@ -1,283 +1,282 @@
 ﻿data_coleta;ticker;descricao;patrimonio;p_vp;dy;dy_5anos;liquidez;tipo;segmento
-2026-12-01;KNCR11;Kinea Rendimentos Imobiliários Fundos;12,59 B;1,02;12,98;11,39;32,40 M;Fundo de Papel;11,51%
-2026-12-01;ISNT11;Itaú Isento Março 28 Fic Fi-Infra;8,21 B;1,01;;;8,74 M;Outro;13,34%
-2026-12-01;HGLG11;Pátria Log;7,66 B;0,89;9,21;8,6;16,37 M;Fundo de Tijolo;-0,09%
-2026-12-01;BTLG11;Btg Pactual Logística;7,53 B;0,92;9,86;8,77;24,13 M;Fundo de Tijolo;3,87%
-2026-12-01;KNIP11;Kinea Índice De Preços Fundo;7,52 B;0,95;11,69;11,77;13,17 M;Fundo de Papel;13,23%
-2026-12-01;ISEN11;Itaú Isento Março 29 Fic Fi De Infraestrutura;7,26 B;1,01;;;4,99 M;Outro;13,95%
-2026-12-01;XPML11;Xp Malls Fundos;7,07 B;0,87;12,11;8,8;26,45 M;Fundo de Tijolo;-6,53%
-2026-12-01;BISE11;Infra Bise;6,05 B;1,01;;;12,00 M;Fundo de Papel;7,48%
-2026-12-01;TRXF11;Trx Real Estate;6,04 B;0,59;19,07;10,57;31,61 M;Fundo de Tijolo;-35,34%
-2026-12-01;XPLG11;Xp Log;5,36 B;0,88;10,7;8,63;8,49 M;Fundo de Tijolo;-2,35%
-2026-12-01;MXRF11;Maxi Renda;5,20 B;0,98;13,23;11,69;29,48 M;Fundo de Papel;5,44%
-2026-12-01;KNRI11;Kinea Renda Imobiliária;4,60 B;0,94;8,71;7,59;7,94 M;Fundo de Tijolo;11,18%
-2026-12-01;ISTT11;Itaú Isento Setembro 29 Fic Fi De Infra Rf;3,99 B;1,01;;;6,88 M;Outro;14,52%
-2026-12-01;GGRC11;Zagros Renda Imobiliária;3,78 B;0,79;13,99;10,01;14,35 M;Fundo de Tijolo;-2,28%
-2026-12-01;ISNN11;Itaú Isento Julho 28 Fic Fiif Infra Rf Resp Lim;3,50 B;1,01;;;6,70 M;Fundo de Papel;11,88%
-2026-12-01;VISC11;Vinci Shopping Centers;3,37 B;0,9;9,51;8,41;8,51 M;Fundo de Tijolo;5,85%
-2026-12-01;HGRU11;Pátria Renda Urbana;3,23 B;0,91;10,07;9,1;7,16 M;Fundo de Tijolo;2,46%
-2026-12-01;HGBS11;Hedge Brasil Shopping;3,21 B;0,86;11,24;8,29;7,11 M;Fundo de Tijolo;-0,78%
-2026-12-01;KNHY11;Kinea High Yield Cri;3,09 B;0,95;13,09;13,18;5,53 M;Fundo de Papel;6,99%
-2026-12-01;CPTS11;Capitania Securities Ii;3,06 B;0,84;15,34;12,21;6,21 M;Fundo de Papel;7,81%
-2026-12-01;IRIM11;Iridium;2,88 B;0,76;16,14;11,76;4,03 M;Fundo de Papel;-3,54%
-2026-12-01;PVBI11;Vbi Prime Properties;2,84 B;0,65;6,56;7,61;6,08 M;Fundo de Tijolo;-8,99%
-2026-12-01;CDII11;Sparta Infra Cdi Fic Fi-Infra;2,70 B;0,93;13,74;14,03;8,37 M;Outro;-4,69%
-2026-12-01;KDIF11;Kinea Fi - Infra;2,69 B;0,97;13,91;9,94;5,38 M;Outro;1,95%
-2026-12-01;GARE11;Guardian Real Estate;2,60 B;0,91;11,09;10,77;2,60 M;Fundo de Tijolo;-0,72%
-2026-12-01;KNUQ11;Kinea Unique Hy Cdi Fundo De Investimento Imob;2,56 B;0,99;13,28;11,17;6,51 M;Fundo de Papel;8,18%
-2026-12-01;TGAR11;Tg Ativo Real;2,52 B;0,31;24,87;13,14;4,42 M;Fundo de Desenvolvimento;-55,35%
-2026-12-01;PMLL11;Genial Malls;2,39 B;0,84;10,87;8,74;5,87 M;Fundo de Tijolo;8,85%
-2026-12-01;RECR11;Fii Rec Recebíveis Imobiliários;2,32 B;0,8;15,15;13,31;4,31 M;Fundo de Papel;0,34%
-2026-12-01;HCTR11;Hectare Ce;2,25 B;0,1;32,16;14,73;654,66 K;Fundo de Papel;-44,14%
-2026-12-01;BRCR11;Btg Pactual Corporate Office;2,19 B;0,53;11,3;9,7;2,45 M;Fundo de Tijolo;14,82%
-2026-12-01;KNCA11;Kinea Crédito Agro Fiagro;2,15 B;0,87;13,18;13,66;3,54 M;Outro;2,88%
-2026-12-01;KNSC11;Kinea Securities;2,13 B;0,99;11,95;12,35;7,57 M;Fundo de Papel;11,66%
-2026-12-01;HSML11;Hsi Malls;2,12 B;0,84;9,65;9,09;6,02 M;Fundo de Tijolo;3,02%
-2026-12-01;JSRE11;Js Real Estate Multigestão - Fii;2,11 B;0,59;8,96;8,16;4,88 M;Outro;-9,78%
-2026-12-01;BRCO11;Bresco Logística;2,06 B;0,94;9,41;8,49;8,41 M;Fundo de Tijolo;-7,62%
-2026-12-01;JURO11;Sparta Infra Fic Fi-Infra;2,05 B;0,93;9,13;13,25;4,87 M;Outro;3,18%
-2026-12-01;GZIT11;Gazit Malls;2,02 B;0,38;16,65;12,38;295,79 K;Fundo Misto;-16,26%
-2026-12-01;LVBI11;Vbi Logístico;1,94 B;0,87;8,02;8,56;5,70 M;Fundo de Tijolo;2,60%
-2026-12-01;KNHF11;Kinea Hedge Fund Fdo De Inv Imob;1,93 B;0,93;12,13;9,59;5,97 M;Fundo Misto;9,71%
-2026-12-01;BTHF11;Btg Pactual Real Estate Hedge Fund;1,91 B;0,91;14,31;7,42;4,43 M;Fundo de Papel;14,99%
-2026-12-01;RZTR11;Riza Terrax;1,89 B;0,7;14,75;12,54;5,70 M;Outro;-17,49%
-2026-12-01;SNEL11;Suno Energias Limpas;1,83 B;0,91;16,37;10,09;9,98 M;Outro;-
-2026-12-01;HGRE11;Patria Escritórios;1,78 B;0,77;9,18;8,68;2,52 M;Fundo de Tijolo;5,62%
-2026-12-01;ALZR11;Alianza Trust Renda Imobiliária;1,76 B;0,92;10,14;8,98;3,94 M;Fundo de Tijolo;2,27%
-2026-12-01;RBVA11;Rio Bravo Renda Varejo;1,75 B;0,77;12,06;11,54;2,29 M;Fundo de Tijolo;-7,34%
-2026-12-01;MCLO11;Mauá Capital Logística;1,73 B;0,74;9,79;7,96;135,77 K;Outro;9,97%
-2026-12-01;GSFI11;General Shop E Outlets Do Brasil;1,66 B;0,72;2,9;2,9;151,89 K;Fundo de Tijolo;17,54%
-2026-12-01;RURA11;Itaú Asset Rural Fiagro;1,64 B;0,76;15,59;12,43;3,12 M;Outro;7,64%
-2026-12-01;VILG11;Vinci Logística;1,63 B;0,85;9,7;8,29;3,75 M;Fundo de Tijolo;7,29%
-2026-12-01;TVRI11;Tivio Renda Imobiliária Fundo De Investimento Imob;1,60 B;0,83;13,84;12,12;1,50 M;Fundo de Tijolo;-0,07%
-2026-12-01;PCIP11;Patria Crédito Imobiliário Índice De Preços Fii;1,59 B;0,75;14,6;8,19;3,70 M;Fundo de Papel;-3,62%
-2026-12-01;HFOF11;Hedge Top;1,59 B;0,81;11,03;9,95;2,78 M;Fundo de Fundos;3,66%
-2026-12-01;MCCI11;Mauá Capital Recebíveis Imobiliários;1,58 B;0,98;13,1;11,88;7,12 M;Fundo de Papel;18,75%
-2026-12-01;RBRR11;Rbr Rendimento High Grade;1,52 B;0,67;15,62;11,36;4,45 M;Fundo de Papel;-16,36%
-2026-12-01;HGCR11;Cghg Recebíveis Imobiliários;1,51 B;0,94;11,69;12,05;3,15 M;Fundo de Papel;9,71%
-2026-12-01;SNME11;Suno Multiestratégia;1,50 B;0,99;15,64;9,69;556,16 K;Fundo Misto;14,22%
-2026-12-01;IFRI11;Itaú Fic Fi Invest Finan Infra Cdi Rf Cp;1,47 B;0,96;15,06;10,8;3,82 M;Outro;0,64%
-2026-12-01;CPSH11;Shoppings Aaa Fdo De Inv Imob;1,41 B;0,85;13,93;10,07;2,43 M;Fundo de Tijolo;2,85%
-2026-12-01;VCJR11;Vectis Juros Real;1,40 B;0,66;16,52;12,58;3,55 M;Fundo de Papel;-3,99%
-2026-12-01;HSLG11;Hsi Logística;1,39 B;0,7;10,38;9,15;1,65 M;Fundo de Tijolo;-6,87%
-2026-12-01;PFIN11;Perfin Apollo Energia Fip Em Infraestrutura;1,39 B;0,75;50,52;6,44;1,71 M;Outro;27,33%
-2026-12-01;BDIF11;Fundo Em Infraestrutura Btg Pactual Dívida Infra;1,39 B;0,87;14,81;12,39;2,04 M;Outro;6,82%
-2026-12-01;VGIR11;Valora Re Iii;1,39 B;0,92;17,21;13,11;6,71 M;Fundo de Papel;7,66%
-2026-12-01;IFRA11;Itau Fdo Inv Cotas Fdo Incent De Inv Infr. Rf Cp;1,38 B;0,97;11,8;11,0;2,49 M;Outro;3,47%
-2026-12-01;IBBP11;Invista Brazilian Business Park Fii;1,35 B;0,91;11,92;10,29;182,30 K;Fundo Misto;3,36%
-2026-12-01;RBRX11;Patria Plus Mult. Real Estate  - Resp. Limitada;1,34 B;0,75;15,55;12,68;2,77 M;Fundo de Fundos;0,58%
-2026-12-01;DEVA11;Devant Recebíveis Imobiliários;1,33 B;0,15;26,82;15,01;505,40 K;Fundo de Papel;-28,40%
-2026-12-01;VGHF11;Valora Hedge;1,30 B;0,55;16,48;13,4;3,09 M;Fundo de Papel;-30,63%
-2026-12-01;VRTA11;Fator Verita;1,30 B;0,82;13,69;12,15;2,08 M;Fundo de Papel;-0,12%
-2026-12-01;PSEC11;Vbi Reits Fof;1,29 B;0,69;15,08;11,58;1,99 M;Fundo de Fundos;-12,86%
-2026-12-01;RBRY11;Rbr Private Crédito Imobiliário;1,27 B;0,78;16,45;12,99;4,47 M;Fundo de Papel;-7,58%
-2026-12-01;BROF11;Brpr Corporate Offices;1,26 B;0,51;12,28;10,43;2,02 M;Fundo de Tijolo;15,32%
-2026-12-01;GTWR11;Green Towers;1,21 B;0,78;12,61;11,52;1,19 M;Fundo de Tijolo;15,21%
-2026-12-01;BINC11;Bradesco Fic Rf Infra Cdi Créd Priv;1,15 B;0,94;14,91;9,29;2,59 M;Outro;9,59%
-2026-12-01;CPTI11;Capitânia Infra Fic Fi-Infra Rf Cp;1,14 B;0,93;15,89;12,28;2,21 M;Outro;8,08%
-2026-12-01;MCRE11;Mauá Capital Real Estate;1,08 B;0,73;18,1;12,94;3,90 M;Fundo de Papel;-6,73%
-2026-12-01;PICE11;Pátria Infraestrutura Energia;1,08 B;0,21;1,64;2,52;119,09 K;Outro;-0,13%
-2026-12-01;VGIP11;Valora Cri Índice De Preço;1,07 B;0,72;15,56;13,07;2,55 M;Fundo de Papel;-5,02%
-2026-12-01;BRZP11;Brz Infra Portos Fdo, Inv. Em Part. Infraestrutura;1,06 B;0,89;;;1,02 M;Outro;31,22%
-2026-12-01;XPIE11;Xp Infra Ii Fdo De Inv Part Ie;1,05 B;0,48;21,18;8,26;925,32 K;Outro;-13,98%
-2026-12-01;KORE11;Kinea Oportunidades Real Estate;1,03 B;0,61;11,11;11,7;2,32 M;Fundo de Tijolo;3,70%
-2026-12-01;JCCJ11;Jhsf Capital Jardins;1,03 B;0,72;14,87;2,38;208,46 K;Fundo de Fundos;6,95%
-2026-12-01;VGIA11;Valora Cra Fdo Inv Nas Cad Prod Agro;1,02 B;0,86;19,13;15,91;1,74 M;Outro;1,22%
-2026-12-01;KNOX11;Knox Debt Fdo. Invest. Part. Infraestrutura;1,01 B;0,97;5,76;4,97;445,61 K;Outro;14,11%
-2026-12-01;URPR11;Urca Prime Renda;1,00 B;0,19;21,29;16,0;503,03 K;Fundo de Papel;-40,38%
-2026-12-01;BTCI11;Fii Btg Pactual Fundo De Cri;986,07 M;0,86;13,59;10,46;2,40 M;Fundo de Papel;4,66%
-2026-12-01;DIVS11;Sparta Infra Inflação Longa Fi-Infra;970,34 M;0,93;14,98;11,7;2,14 M;Fundo de Desenvolvimento;-0,24%
-2026-12-01;BBIG11;Fii Bbig;962,57 M;0,55;11,19;10,68;1,08 M;Fundo de Tijolo;-16,25%
-2026-12-01;NMKS11;Nm Ksm Log;959,21 M;0,69;;;1,27 M;Fundo de Papel;104,77%
-2026-12-01;RBRP11;Rbr Properties;954,90 M;0,63;9,28;8,33;576,78 K;Fundo de Tijolo;3,74%
-2026-12-01;SNAG11;Suno Agro;901,38 M;0,95;16,41;11,05;2,28 M;Outro;9,50%
-2026-12-01;AQPA11;Arquipeo;896,76 M;0,81;2,37;2,37;4,60 M;Fundo de Tijolo;-
-2026-12-01;KNDI11;Kinea Estrategia Infra;895,00 M;0,92;14,28;8,15;1,48 M;Outro;1,85%
-2026-12-01;BPML11;Btg Pactual Shoppings;883,92 M;0,78;11,89;8,35;703,21 K;Fundo de Tijolo;31,57%
-2026-12-01;VINO11;Vinci Offices;813,41 M;0,42;11,33;9,98;353,57 K;Fundo de Tijolo;-22,08%
-2026-12-01;RZAK11;Riza Akin;774,46 M;0,79;18,55;14,98;1,38 M;Fundo de Papel;-0,14%
-2026-12-01;BTRU11;Hsi Renda Imobiliária;769,71 M;1,0;11,22;11,22;240,28 K;Fundo Misto;-0,17%
-2026-12-01;RECT11;Fii Rec Renda Imobiliária;766,95 M;0,36;16,77;11,2;358,44 K;Outro;5,16%
-2026-12-01;XPCI11;Xp Credito Imobiliário;763,23 M;0,87;12,71;12,51;2,08 M;Fundo de Papel;6,08%
-2026-12-01;RVBI11;Vbi Reits Fof (Old);760,04 M;0,81;;11,14;1,18 M;Fundo de Fundos;1,41%
-2026-12-01;HABT11;Habitat Ii;754,24 M;0,68;16,54;14,84;1,06 M;Fundo de Papel;2,41%
-2026-12-01;IVBP11;Invista Business Park;751,38 M;1,14;1,92;1,92;230,00 K;Fundo de Tijolo;0,43%
-2026-12-01;FATN11;Athena I;742,14 M;0,82;12,0;10,39;2,14 M;Fundo de Tijolo;6,91%
-2026-12-01;ICDI11;Itaú Crédito Imobiliário Cdi;740,11 M;0,94;8,63;8,63;159,00 K;Outro;-5,32%
-2026-12-01;VIGT11;Vinci Energia;726,94 M;0,6;5,56;8,4;593,02 K;Outro;25,57%
-2026-12-01;CCME11;Canuma Capital Multiestratégia;718,84 M;0,84;11,69;8,3;231,94 K;Fundo Misto;14,92%
-2026-12-01;CPOF11;Capitânia Office Fii - Fdo De Inv Imob;707,03 M;0,93;6,33;7,3;14,67 M;Fundo Misto;16,98%
-2026-12-01;RCRB11;Rio Bravo Renda Corporativa;702,03 M;0,7;9,38;7,25;943,76 K;Fundo de Tijolo;13,98%
-2026-12-01;BTAL11;Btg Pactual Agro Logística;683,65 M;0,69;15,05;10,64;603,16 K;Fundo de Tijolo;14,54%
-2026-12-01;PQDP11;Parque Dom Pedro Shopping Center;675,98 M;0,92;8,31;9,07;796,57 K;Fundo de Tijolo;4,06%
-2026-12-01;CPUR11;Classe Única Do Capitânia Hbc Renda Urbana;669,12 M;1,04;10,92;9,33;3,60 M;Outro;6,08%
-2026-12-01;JSAF11;Js Ativos Financeiros;668,67 M;0,79;12,94;10,68;2,41 M;Fundo de Papel;5,26%
-2026-12-01;MFII11;Mérito Desenvolvimento Imobiliário;660,47 M;0,3;29,34;13,8;310,90 K;Fundo de Desenvolvimento;-56,25%
-2026-12-01;RZAG11;Fdo Inv Cadeias Prod Agro Riza Agro;646,91 M;0,83;17,43;12,78;1,35 M;Outro;0,90%
-2026-12-01;FZDB11;051 Agro Faziii Fdo Inv Nas Cad Prod Agro;645,24 M;0,89;2,48;3,32;757,36 K;Fundo Misto;15,84%
-2026-12-01;SHPH11;Shopping Pátio Higienópolis;630,98 M;0,95;6,12;6,33;116,81 K;Fundo de Tijolo;18,68%
-2026-12-01;RBRL11;Rbr Log;620,73 M;0,78;11,04;9,73;1,60 M;Fundo de Tijolo;-7,35%
-2026-12-01;TJKB11;Tjk Renda Imobiliária;599,91 M;0,91;13,51;10,43;1,99 M;Outro;15,32%
-2026-12-01;CPLG11;Capitânia Logística Fii;596,17 M;1,04;15,27;6,24;558,04 K;Fundo Misto;0,36%
-2026-12-01;TRBL11;Fdo De Invest Imob Tellus Rio Bravo Renda Logistic;592,28 M;0,6;19,52;9,77;525,67 K;Fundo de Tijolo;-17,94%
-2026-12-01;KFOF11;Kinea Fii;584,44 M;0,91;11,58;10,28;1,48 M;Fundo de Fundos;0,93%
-2026-12-01;BCRI11;Banestes Recebíveis Imobiliários;525,24 M;0,58;18,27;13,62;461,84 K;Fundo de Papel;-12,76%
-2026-12-01;ABCP11;Grand Plaza Shopping;521,75 M;0,62;9,35;8,74;116,77 K;Fundo de Tijolo;-0,68%
-2026-12-01;TRXB11;Trx Real Estate Ii;519,97 M;1,85;13,91;12,08;28,02 M;Fundo de Desenvolvimento;44,70%
-2026-12-01;ITRI11;Itaú Total Return Fii;515,01 M;0,88;13,19;10,47;1,37 M;Fundo Misto;3,77%
-2026-12-01;ADSH11;Ad Shopping Fundo De Investimento Imobiliário;506,09 M;1,06;2,13;2,13;2,28 M;Fundo Misto;8,61%
-2026-12-01;AFHI11;Af Invest Cri;503,34 M;0,98;12,9;12,07;1,55 M;Fundo de Papel;11,46%
-2026-12-01;BODB11;Bocaina Infra;500,30 M;0,93;14,31;10,07;1,52 M;Outro;13,42%
-2026-12-01;TEPP11;Tellus Properties;493,25 M;0,75;15,7;9,58;1,96 M;Fundo de Tijolo;-6,65%
-2026-12-01;VPPR11;V2 Prime Properties;483,00 M;0,8;;7,55;620,28 K;Fundo Misto;62,87%
-2026-12-01;RINV11;Real Investor;480,36 M;1,03;13,71;10,76;1,13 M;Outro;9,06%
-2026-12-01;INLG11;Inter Logístico Fii;479,59 M;0,57;10,1;9,85;254,70 K;Fundo de Tijolo;-17,79%
-2026-12-01;HREC11;Hedge Recebíveis;463,38 M;0,93;11,81;11,73;671,58 K;Fundo de Papel;12,63%
-2026-12-01;TOPP11;Rbr Top Offices Fii;460,39 M;0,62;14,41;7,76;536,60 K;Fundo de Tijolo;2,07%
-2026-12-01;VCRA11;Vectis Datagro Cr Agr;458,87 M;0,48;21,18;14,46;494,00 K;Outro;-9,62%
-2026-12-01;JMBI11;Jivemaua Bossanova;446,26 M;0,7;18,08;9,31;950,73 K;Outro;1,69%
-2026-12-01;JASC11;Jasc Renda Varejo;441,09 M;0,92;8,19;5,56;452,27 K;Fundo de Tijolo;9,76%
-2026-12-01;XPCA11;Xp Crédito Agrícola;437,74 M;0,71;16,74;14,82;691,22 K;Outro;-2,97%
-2026-12-01;CACR11;Cartesia Recebíveis Imobiliários;432,38 M;0,1;70,14;16,65;168,57 K;Fundo de Papel;-86,18%
-2026-12-01;FCFL11;Campus Faria Lima;431,37 M;0,93;9,62;8,45;163,89 K;Fundo de Tijolo;2,59%
-2026-12-01;ENDD11;Endurance Debt;429,77 M;1,05;9,84;7,14;305,82 K;Outro;16,07%
-2026-12-01;VRTM11;Fator Verità Multiestratégia;429,24 M;0,65;16,61;9,39;339,82 K;Outro;1,02%
-2026-12-01;RZAT11;Riza Arctium Real Estate;426,76 M;0,77;18,38;14,17;679,12 K;Fundo de Tijolo;4,01%
-2026-12-01;CLIN11;Clave Índices De Preços;425,37 M;0,87;14,09;9,64;611,91 K;Fundo de Papel;13,22%
-2026-12-01;HTMX11;Fii Hotel Maxinvest;422,51 M;0,93;10,9;9,82;326,17 K;Fundo de Tijolo;5,47%
-2026-12-01;FGAA11;Fg Agro Fdo De Invest;417,87 M;0,85;16,96;15,43;888,76 K;Outro;6,20%
-2026-12-01;AZIN11;Az Quest Infra-Yield Ii Fip-Ie;416,20 M;0,98;17,5;12,76;1,02 M;Outro;12,80%
-2026-12-01;FIIB11;Industrial Do Brasil;407,34 M;0,73;7,56;8,64;161,78 K;Fundo de Tijolo;-2,69%
-2026-12-01;SNCI11;Suno Recebíveis Imobiliários;404,00 M;0,84;14,91;11,2;436,48 K;Fundo de Papel;13,35%
-2026-12-01;PPEI11;Prisma Proton Energia;401,10 M;0,92;18,55;9,32;399,70 K;Outro;22,82%
-2026-12-01;PREE11;Sparta Infra Estrategico Fund De Invest;390,88 M;0,95;8,99;8,99;776,04 K;Fundo de Papel;-1,72%
-2026-12-01;LASC11;Legatus Shoppings;387,55 M;0,81;6,86;8,66;119,86 K;Fundo de Tijolo;6,73%
-2026-12-01;BDIV11;Btg Pactual Infraestrutura Dividendos;386,49 M;0,98;38,55;17,96;261,18 K;Outro;27,84%
-2026-12-01;ICRI11;Itaú Crédito Imobiliário Ipca;385,58 M;0,86;13,22;12,62;763,26 K;Fundo de Papel;12,15%
-2026-12-01;CXCO11;Caixa Imóveis Corporativos;381,53 M;0,77;11,25;11,11;187,52 K;Fundo de Tijolo;32,75%
-2026-12-01;BTRA11;Btg Pactual Terras Agrícolas;381,04 M;0,56;16,45;8,39;258,84 K;Outro;28,69%
-2026-12-01;BBGO11;Bb Fundo De Invest De Crédito Fiagro;377,98 M;0,65;15,14;12,91;240,85 K;Outro;7,16%
-2026-12-01;LIFE11;Life Capital;377,28 M;0,68;20,16;14,95;670,80 K;Outro;-4,30%
-2026-12-01;NEWL11;Newport Logística;369,94 M;0,81;10,4;11,13;162,34 K;Fundo de Tijolo;9,29%
-2026-12-01;AIEC11;Autonomy Edifícios Corporativos;365,33 M;0,96;5,92;12,22;1,56 M;Fundo de Tijolo;48,74%
-2026-12-01;PLAG11;Vbi Agro;362,00 M;0,92;11,24;10,78;147,49 K;Fundo Misto;41,45%
-2026-12-01;AZPL11;Az Quest Panorama Logística Fii;361,97 M;0,88;11,07;10,21;612,61 K;Fundo Misto;9,84%
-2026-12-01;PORD11;Polo Recebíveis Imobiliários Ii;356,11 M;0,84;14,73;13,18;766,19 K;Fundo de Papel;14,56%
-2026-12-01;AJFI11;Aj Malls;350,48 M;0,79;7,93;6,72;301,64 K;Fundo de Tijolo;13,93%
-2026-12-01;CYCR11;Cyrela Crédito;346,12 M;0,88;14,72;12,17;1,02 M;Fundo de Papel;12,16%
-2026-12-01;XPIN11;Invista Industrial;344,54 M;0,6;22,4;9,98;721,70 K;Fundo de Tijolo;-56,71%
-2026-12-01;RPRI11;Rbr Premium Recebíveis Imobiliários;344,39 M;0,69;15,07;13,24;841,49 K;Fundo de Papel;-9,85%
-2026-12-01;BCIA11;Bradesco Carteira Imobiliária Ativa;343,56 M;0,89;12,67;10,22;527,47 K;Fundo de Fundos;5,48%
-2026-12-01;KCRE11;Kinea Creditas;340,52 M;0,87;12,74;11,79;481,92 K;Fundo de Papel;9,14%
-2026-12-01;MANA11;Manatí Capital Hedge Fund;339,47 M;0,97;14,38;12,34;1,48 M;Outro;14,43%
-2026-12-01;OUJP11;Ourinvest Jpp;323,66 M;0,58;24,97;13,67;528,58 K;Fundo de Papel;-8,24%
-2026-12-01;NSLU11;Hospital Nossa Senhora De Lourdes;323,10 M;0,74;12,42;10,07;149,23 K;Fundo de Tijolo;-92,26%
-2026-12-01;XPSF11;Xp Selection Fundo De Fundos;313,07 M;0,84;12,62;11,42;651,78 K;Fundo de Fundos;9,12%
-2026-12-01;EGAF11;Ecoagro I Fdo Inv Cadeias Prod Agroind;308,41 M;0,77;21,25;16,27;836,10 K;Outro;-4,38%
-2026-12-01;SNFF11;Sunofofi - Fii;307,18 M;0,97;11,32;9,76;356,26 K;Fundo de Fundos;19,70%
-2026-12-01;SPMO11;Fii Supremo;306,25 M;0,71;;;162,96 K;Fundo Misto;-
-2026-12-01;TRXY11;Trx Hedge Fund;304,08 M;0,77;18,91;7,99;220,79 K;Outro;-13,71%
-2026-12-01;HDOF11;Hedge Desenvolvimento Logístico;298,75 M;0,85;;;1,11 M;Fundo de Desenvolvimento;-21,05%
-2026-12-01;INHF11;Fii Inhf;297,55 M;0,88;13,56;13,56;429,50 K;Fundo de Papel;-16,11%
-2026-12-01;SAPI11;Santander Papéis Imobiliários;296,53 M;0,81;15,94;9,76;311,77 K;Fundo de Papel;8,10%
-2026-12-01;VGRI11;Valora Renda Imob Fundo De Inves Imob;294,41 M;0,63;18,05;17,45;232,93 K;Fundo de Tijolo;-21,07%
-2026-12-01;VVRI11;V2 Renda Imobiliária Fdo De Inv Imob;285,09 M;0,96;3,71;10,81;185,73 K;Outro;3,36%
-2026-12-01;BPFF11;Brasil Plural Absoluto;279,19 M;0,86;;10,79;305,22 K;Fundo de Fundos;-1,83%
-2026-12-01;WHGR11;Whg Real Estate;276,06 M;0,92;13,4;11,65;351,11 K;Fundo Misto;6,35%
-2026-12-01;CJCT11;Cidade Jardim Continental Tower;266,03 M;0,99;3,79;2,67;365,99 K;Fundo de Tijolo;32,55%
-2026-12-01;VXXV11;Vx Xvi;265,43 M;1,6;;5,49;20,82 M;Fundo de Desenvolvimento;20,79%
-2026-12-01;GAME11;Guardian Multiestratégia I;265,00 M;0,91;14,07;10,81;237,38 K;Fundo de Papel;11,90%
-2026-12-01;BBFO11;Bb Fundo De Fundos;258,00 M;0,96;15,96;11,44;296,56 K;Fundo de Fundos;13,32%
-2026-12-01;BODI11;Bocaina Infra Cdi Fic Fi Infra Rf;253,45 M;1,05;9,31;9,31;777,51 K;Outro;8,74%
-2026-12-01;RDIV11;Rbr Desenvolvimento Iv;250,45 M;0,89;;;386,79 K;Fundo de Papel;-
-2026-12-01;ALZC11;Fii Alianzac;244,40 M;0,74;18,4;13,7;228,46 K;Fundo de Papel;-5,01%
-2026-12-01;HGBL11;Hedge Brasil Logístico Ind Fund Inv Imob Resp Lim;243,95 M;0,94;9,24;12,52;879,60 K;Fundo de Tijolo;2,84%
-2026-12-01;GRUL11;Icatu Vanguarda Gru Logístico;239,71 M;0,8;11,27;9,26;250,57 K;Fundo de Tijolo;4,97%
-2026-12-01;CRAA11;Sparta Fiagro Fdo Inv Nas Cad Prod Agro;239,32 M;0,85;16,12;13,33;582,36 K;Outro;4,45%
-2026-12-01;XPID11;Xp Infra Debêntures;232,28 M;0,66;16,46;13,11;363,20 K;Outro;17,88%
-2026-12-01;HSAF11;Hsi Ativos Financeiros;224,17 M;0,84;14,06;13,3;424,24 K;Fundo de Papel;10,51%
-2026-12-01;HOFC11;Hedge Office Income;219,63 M;0,53;;8,18;708,89 K;Fundo de Tijolo;3,09%
-2026-12-01;RZLC11;Riza Lecci;218,98 M;0,99;14,26;4,99;704,58 K;Fundo de Papel;15,35%
-2026-12-01;RBFM11;Rio Bravo Multiestratégia Fii;217,65 M;0,78;11,85;11,85;323,79 K;Fundo Misto;-5,11%
-2026-12-01;CXAG11;Caixa Agências;216,36 M;0,7;11,95;11,29;220,22 K;Fundo de Tijolo;-1,58%
-2026-12-01;CNES11;Cenesp;215,37 M;0,26;3,64;4,88;252,13 K;Fundo de Tijolo;-7,34%
-2026-12-01;RBRK11;Rbr Prime Offices;211,33 M;0,92;;;4,79 M;Fundo de Tijolo;-1,36%
-2026-12-01;JSCR11;Js Recebíveis Imobiliários;209,57 M;0,82;27,23;10,04;405,87 K;Fundo de Papel;12,37%
-2026-12-01;AAZQ11;Az Quest Fiagro;208,34 M;0,66;16,05;16,41;501,92 K;Outro;-20,72%
-2026-12-01;JGPX11;Jgp Crédito;205,08 M;0,57;17,7;14,43;188,39 K;Outro;-5,99%
-2026-12-01;FIGS11;General Shopping Fundo De Investimento;200,10 M;0,69;11,0;9,0;188,14 K;Fundo de Tijolo;12,51%
-2026-12-01;ZAGH11;Zagros Multiestratégia Fii;199,35 M;0,71;10,48;12,46;258,10 K;Fundo Misto;-36,51%
-2026-12-01;CPTR11;Capitania Agro Strategies;197,65 M;0,67;19,85;12,6;186,33 K;Outro;5,06%
-2026-12-01;HBCR11;Hbc Renda Urbana;197,23 M;1,17;5,71;9,74;34,21 M;Fundo Misto;16,83%
-2026-12-01;BLMG11;Bluemacaw Logística;195,80 M;0,62;17,58;11,59;139,14 K;Fundo de Tijolo;-5,70%
-2026-12-01;VCRI11;Vinci Credit;195,14 M;0,7;15,19;12,92;267,49 K;Fundo de Papel;10,05%
-2026-12-01;BLCA11;Bluemacaw Catuaí Triple A;191,54 M;0,78;10,46;8,61;540,95 K;Fundo Misto;14,46%
-2026-12-01;RBHG11;Rio Bravo Crédito Imobiliário High Grade;189,27 M;0,6;18,22;13,96;387,46 K;Fundo de Papel;-2,58%
-2026-12-01;MIDW11;Fii Midw;189,17 M;1,1;1,84;1,84;7,44 M;Fundo de Tijolo;12,02%
-2026-12-01;BIDB11;Inter Fi-Infra;188,73 M;0,96;15,08;13,55;208,70 K;Outro;9,81%
-2026-12-01;VVMR11;Fii Multi Renda Urbana;187,67 M;1,18;0,26;6,11;164,64 K;Fundo Misto;20,34%
-2026-12-01;AGRX11;Exes Araguaia;187,37 M;0,71;19,68;12,58;208,04 K;Outro;9,12%
-2026-12-01;VVCR11;V2 Recebíveis Imobiliários;186,71 M;0,82;14,63;11,59;105,15 K;Fundo de Papel;2,19%
-2026-12-01;BCDI11;Btg Pactual Dívida Infr Cdi Fic De Fi Inf Rf Cp Rl;186,56 M;0,89;5,39;5,39;831,58 K;Outro;-8,75%
-2026-12-01;FIIP11;Rb Capital Renda I;185,90 M;0,68;11,45;9,84;546,01 K;Fundo de Tijolo;-12,84%
-2026-12-01;KIVO11;Kilima Volkano Recebíveis Imobiliários;185,66 M;0,63;18,88;15,63;412,75 K;Fundo de Papel;-0,29%
-2026-12-01;VINF11;Vinland Infraestrutura Fi Fif Debentures Infra;185,50 M;0,85;15,68;3,39;272,63 K;Outro;-0,86%
-2026-12-01;SPXS11;Spx Real Estate Multiestratégia;184,51 M;0,79;16,36;10,73;357,98 K;Outro;-0,41%
-2026-12-01;FIIP11B;Rb Capital Renda I (Old);184,00 M;0,81;;9,98;598,24 K;Fundo de Tijolo;-4,27%
-2026-12-01;BRFT11;Bradesco Farmtech;182,51 M;;16,39;12,33;146,23 K;Fundo de Papel;-20,12%
-2026-12-01;RBHY11;Rio Bravo Crédito Imobiliário High Yield;177,64 M;0,59;20,25;14,71;285,18 K;Fundo de Papel;-15,72%
-2026-12-01;COPN11;Copérnico Fip Infra;175,95 M;0,48;;0,66;323,72 K;Outro;-4,69%
-2026-12-01;PLCR11;Plural Recebíveis;175,91 M;0,94;;11,98;612,26 K;Fundo de Papel;12,63%
-2026-12-01;ARRI11;Átrio Reit Recebíveis Imobiliários;174,37 M;0,37;24,52;14,62;125,77 K;Fundo de Papel;-44,62%
-2026-12-01;SNFZ11;Suno Fazendas Fiagro – Imobiliário;173,39 M;0,91;13,2;6,11;206,44 K;Outro;4,00%
-2026-12-01;BTML11;Barra Malls Fundo De Investimento Imobiliário;165,54 M;0,54;15,14;11,34;11,66 M;Fundo de Tijolo;1,46%
-2026-12-01;SEQR11;Sequoia Iii Renda Imobiliária;162,00 M;0,56;13,02;12,18;138,05 K;Outro;20,74%
-2026-12-01;EURO11;Europar;161,82 M;0,77;7,89;9,27;129,41 K;Fundo de Tijolo;9,50%
-2026-12-01;BSLT11;Permuta Financeira Lote5;154,78 M;0,72;;;127,99 K;Fundo de Tijolo;-2,39%
-2026-12-01;BTAG11;Btg Pactual Crédito Agrícola Fiagro;153,86 M;0,86;17,31;11,94;299,67 K;Outro;3,66%
-2026-12-01;FYTO11;Nch Brasil Recebíveis Imobiliários;153,39 M;0,74;16,3;14,05;136,94 K;Fundo de Papel;7,38%
-2026-12-01;NCHB11;Nch Brasil Recebíveis Imobiliários (Old);148,98 M;0,82;;11,77;109,74 K;Fundo de Papel;-6,67%
-2026-12-01;OUFF11;Ourinvest;142,52 M;0,78;;10,19;264,30 K;Fundo de Fundos;-6,49%
-2026-12-01;PMIS11;Paramis Hedge Fund;137,51 M;0,77;14,59;13,72;234,20 K;Outro;5,15%
-2026-12-01;GCRA11;Galápagos Recebíveis Do Agronegócio;137,11 M;0,58;17,99;14,93;186,48 K;Outro;4,71%
-2026-12-01;EXES11;Exes;136,23 M;0,98;16,51;10,62;479,31 K;Fundo de Papel;17,10%
-2026-12-01;GCRI11;Galapagos Recebíveis Imobiliários;134,14 M;0,67;16,47;14,26;287,81 K;Fundo de Papel;14,41%
-2026-12-01;RIFF11;Riff Fi-Infra;131,61 M;0,8;13,63;7,92;444,33 K;Outro;5,24%
-2026-12-01;BIPD11;Brio Real Estate Iv Fii;120,17 M;0,9;3,52;4,82;155,08 K;Fundo Misto;2,14%
-2026-12-01;WTSP11;Ourinvest Re I;117,54 M;0,63;9,68;9,68;514,11 K;Fundo de Tijolo;33,20%
-2026-12-01;ALZM11;Alianza Multiestratégia;113,20 M;0,86;;9,55;205,61 K;Fundo de Fundos;-9,60%
-2026-12-01;SPDE11;Whg Finvest Sp Realty;106,35 M;0,61;64,98;4,47;138,33 K;Fundo de Desenvolvimento;-
-2026-12-01;SMRE11;Smart Real Estate;102,42 M;0,56;21,29;12,08;433,73 K;Outro;0,99%
-2026-12-01;NUIF11;Nu Fi-Infra;102,36 M;0,92;8,0;9,26;106,66 K;Outro;7,24%
-2026-12-01;DVLP11;Speciale Real Estate Development;100,34 M;1,0;0,36;0,36;242,61 K;Fundo de Tijolo;-2,86%
-2026-12-01;IAAG11;Inter Amerra - Fiagro;99,53 M;0,67;19,47;11,59;191,51 K;Outro;-4,89%
-2026-12-01;VIUR11;Vinci Imóveis Urbanos;97,96 M;0,65;12,42;11,11;102,86 K;Fundo Misto;-55,26%
-2026-12-01;SUIN11;Sulamérica Infra Cdi Fi Fif Infra Renda Fixa;96,48 M;0,81;14,09;2,33;159,66 K;Outro;-14,47%
-2026-12-01;KOPA11;Kinea Oportunidades Agro I;81,64 M;0,82;44,63;10,5;117,00 K;Outro;7,03%
-2026-12-01;GRAV11;Gravataí Shopping;75,00 M;1,28;;;359,88 K;Fundo de Tijolo;4,11%
-2026-12-01;LKDV11;Development V1;74,47 M;0,99;;;277,60 K;Fundo de Papel;10,46%
-2026-12-01;RBIF11;Rio Bravo Esg;71,24 M;0,67;12,89;9,8;251,69 K;Outro;-12,85%
-2026-12-01;NEWU11;Newport Renda Urbana;71,24 M;1,22;5,31;1,61;155,13 K;Fundo de Tijolo;14,49%
-2026-12-01;VCTH11;Vera Cruz Three;67,52 M;1,07;;;131,37 K;Fundo de Papel;-2,90%
-2026-12-01;CPFF11;Capitânia Reit Fof;67,46 M;1,12;;8,51;4,78 M;Fundo de Fundos;8,93%
-2026-12-01;SNID11;Suno Infra Debêntures Infra Renda Fixa Cp;67,37 M;1,07;14,44;11,98;101,35 K;Outro;6,06%
-2026-12-01;KDOL11;Kinea Agro Income Usd Fiagro;66,52 M;0,9;5,23;3,18;157,68 K;Outro;0,44%
-2026-12-01;CCVA11;Canuma Capital Renda Varejo;66,25 M;0,83;14,65;14,65;175,12 K;Outro;22,20%
-2026-12-01;TMPS11;Itaú Tempus;65,32 M;0,99;14,69;9,37;653,05 K;Outro;19,16%
-2026-12-01;ITIT11;Inter Teve Indice De Tijolo;63,65 M;0,81;11,9;9,2;167,84 K;Fundo de Fundos;-7,32%
-2026-12-01;AERO11;Hco Opps Aero I;60,76 M;1,03;;;940,42 K;Fundo de Tijolo;1,00%
-2026-12-01;ICNE11;Ícone Fii;57,86 M;1,03;24,28;22,51;1,42 M;Fundo de Desenvolvimento;1,84%
-2026-12-01;DVLT11;Fii Dvlt;53,25 M;1,0;0,5;0,5;165,57 K;Fundo de Desenvolvimento;1,35%
-2026-12-01;VVDI11;V2 Recebíveis Cdi;50,27 M;0,99;4,03;4,03;147,83 K;Fundo de Papel;3,84%
-2026-12-01;VANG11;Vang Infra;48,27 M;1,02;10,14;8,48;1,29 M;Outro;7,51%
-2026-12-01;OXRL11;Fii Oxrl;47,71 M;1,36;7,07;0,76;1,60 M;Fundo Misto;4,72%
-2026-12-01;EMET11;Emet Multiestratégia Fii;45,55 M;0,99;14,56;5,8;542,52 K;Fundo Misto;-1,42%
-2026-12-01;VALO11;Valora Deb Inc Fic Fdo Inc Inv Infra Rf;42,05 M;1,13;9,73;4,5;200,07 K;Fundo de Papel;13,09%
-2026-12-01;ROCA11;Ceres Renda Agro;41,82 M;0,99;;;101,48 K;Outro;4,00%
-2026-12-01;ASRF11;Asa Retrofits I Fundo De Investimento Imobiliário;37,83 M;1,3;;;171,41 K;Fundo de Desenvolvimento;11,99%
-2026-12-01;REME11;Rb Multiestratégia Imobiliária;36,38 M;1,11;9,87;9,87;708,79 K;Fundo de Fundos;38,57%
-2026-12-01;BMLT11;Permuta Financeira Lote5;33,04 M;0,95;;;121,47 K;Fundo de Tijolo;3,84%
-2026-12-01;VGII11;Fii Vgii;32,27 M;1,03;3,93;2,86;1,86 M;Fundo de Papel;-3,32%
-2026-12-01;PNPR11;Panorama Properties;30,94 M;1,43;8,31;1,16;2,25 M;Fundo de Desenvolvimento;17,26%
-2026-12-01;ERCR11;Estoque Residencial E Comercial Rj;21,90 M;0,36;;5,97;1,64 M;Fundo de Tijolo;0,75%
-2026-12-01;NAUI11;Ten Desenvolvimento;21,71 M;2,35;;;218,46 K;Fundo de Tijolo;-10,55%
+2026-12-02;KNCR11;Kinea Rendimentos Imobiliários Fundos;12,59 B;1,01;13,2;11,39;32,40 M;Fundo de Papel;11,30%
+2026-12-02;ISNT11;Itaú Isento Março 28 Fic Fi-Infra;8,21 B;1,0;;;8,74 M;Outro;13,11%
+2026-12-02;HGLG11;Pátria Log;7,66 B;0,87;9,44;8,6;16,37 M;Fundo de Tijolo;-2,16%
+2026-12-02;BTLG11;Btg Pactual Logística;7,53 B;0,92;9,89;8,77;24,13 M;Fundo de Tijolo;3,75%
+2026-12-02;KNIP11;Kinea Índice De Preços Fundo;7,52 B;0,93;12,05;11,77;13,17 M;Fundo de Papel;11,67%
+2026-12-02;ISEN11;Itaú Isento Março 29 Fic Fi De Infraestrutura;7,26 B;1,0;;;4,99 M;Outro;13,82%
+2026-12-02;XPML11;Xp Malls Fundos;7,07 B;0,86;12,22;8,8;26,45 M;Fundo de Tijolo;-7,66%
+2026-12-02;BISE11;Infra Bise;6,05 B;1,01;;;12,00 M;Fundo de Papel;7,53%
+2026-12-02;TRXF11;Trx Real Estate;6,04 B;0,57;21,56;10,57;31,61 M;Fundo de Tijolo;-37,12%
+2026-12-02;XPLG11;Xp Log;5,36 B;0,85;11,17;8,63;8,49 M;Fundo de Tijolo;-5,62%
+2026-12-02;MXRF11;Maxi Renda;5,20 B;0,96;13,47;11,69;29,48 M;Fundo de Papel;5,01%
+2026-12-02;KNRI11;Kinea Renda Imobiliária;4,60 B;0,91;9,07;7,59;7,94 M;Fundo de Tijolo;6,42%
+2026-12-02;ISTT11;Itaú Isento Setembro 29 Fic Fi De Infra Rf;3,99 B;1,0;;;6,88 M;Outro;13,23%
+2026-12-02;GGRC11;Zagros Renda Imobiliária;3,78 B;0,76;15,63;10,01;14,35 M;Fundo de Tijolo;-4,59%
+2026-12-02;ISNN11;Itaú Isento Julho 28 Fic Fiif Infra Rf Resp Lim;3,50 B;1,0;;;6,70 M;Fundo de Papel;11,79%
+2026-12-02;VISC11;Vinci Shopping Centers;3,37 B;0,87;9,9;8,41;8,51 M;Fundo de Tijolo;2,34%
+2026-12-02;HGRU11;Pátria Renda Urbana;3,23 B;0,89;10,34;9,1;7,16 M;Fundo de Tijolo;-0,01%
+2026-12-02;HGBS11;Hedge Brasil Shopping;3,21 B;0,85;11,43;8,29;7,11 M;Fundo de Tijolo;-2,12%
+2026-12-02;KNHY11;Kinea High Yield Cri;3,09 B;0,92;13,55;13,18;5,53 M;Fundo de Papel;5,46%
+2026-12-02;CPTS11;Capitania Securities Ii;3,06 B;0,82;15,61;12,21;6,21 M;Fundo de Papel;7,12%
+2026-12-02;IRIM11;Iridium;2,88 B;0,73;16,72;11,76;4,03 M;Fundo de Papel;-10,07%
+2026-12-02;PVBI11;Vbi Prime Properties;2,84 B;0,6;7,67;7,61;6,08 M;Fundo de Tijolo;-16,91%
+2026-12-02;CDII11;Sparta Infra Cdi Fic Fi-Infra;2,70 B;0,9;15,3;14,03;8,37 M;Outro;-6,52%
+2026-12-02;KDIF11;Kinea Fi - Infra;2,69 B;0,95;14,13;9,94;5,38 M;Outro;1,72%
+2026-12-02;GARE11;Guardian Real Estate;2,60 B;0,89;12,45;10,77;2,60 M;Fundo de Tijolo;-1,48%
+2026-12-02;KNUQ11;Kinea Unique Hy Cdi Fundo De Investimento Imob;2,56 B;0,96;14,79;11,17;6,51 M;Fundo de Papel;6,93%
+2026-12-02;TGAR11;Tg Ativo Real;2,52 B;0,3;26,16;13,14;4,42 M;Fundo de Desenvolvimento;-57,03%
+2026-12-02;PMLL11;Genial Malls;2,39 B;0,82;12,13;8,74;5,87 M;Fundo de Tijolo;7,41%
+2026-12-02;RECR11;Fii Rec Recebíveis Imobiliários;2,32 B;0,8;15,19;13,31;4,31 M;Fundo de Papel;-0,17%
+2026-12-02;HCTR11;Hectare Ce;2,25 B;0,1;32,0;14,73;654,66 K;Fundo de Papel;-43,49%
+2026-12-02;BRCR11;Btg Pactual Corporate Office;2,19 B;0,48;12,33;9,7;2,45 M;Fundo de Tijolo;5,36%
+2026-12-02;KNCA11;Kinea Crédito Agro Fiagro;2,15 B;0,85;14,56;13,66;3,54 M;Outro;3,70%
+2026-12-02;KNSC11;Kinea Securities;2,13 B;0,96;13,25;12,35;7,57 M;Fundo de Papel;10,54%
+2026-12-02;HSML11;Hsi Malls;2,12 B;0,8;11,01;9,09;6,02 M;Fundo de Tijolo;-1,23%
+2026-12-02;JSRE11;Js Real Estate Multigestão - Fii;2,11 B;0,58;10,0;8,16;4,88 M;Outro;-0,20%
+2026-12-02;BRCO11;Bresco Logística;2,06 B;0,92;10,48;8,49;8,41 M;Fundo de Tijolo;-0,67%
+2026-12-02;JURO11;Sparta Infra Fic Fi-Infra;2,05 B;0,92;9,3;13,25;4,87 M;Outro;1,17%
+2026-12-02;GZIT11;Gazit Malls;2,02 B;0,38;16,73;12,38;295,79 K;Fundo Misto;-16,12%
+2026-12-02;LVBI11;Vbi Logístico;1,94 B;0,83;9,39;8,56;5,70 M;Fundo de Tijolo;1,01%
+2026-12-02;KNHF11;Kinea Hedge Fund Fdo De Inv Imob;1,93 B;0,88;13,86;9,59;5,97 M;Fundo Misto;6,85%
+2026-12-02;BTHF11;Btg Pactual Real Estate Hedge Fund;1,91 B;0,87;15,02;7,42;4,43 M;Fundo de Papel;9,54%
+2026-12-02;RZTR11;Riza Terrax;1,89 B;0,67;16,71;12,54;5,70 M;Outro;-18,91%
+2026-12-02;SNEL11;Suno Energias Limpas;1,83 B;0,87;17,02;10,09;9,98 M;Outro;-4,08%
+2026-12-02;HGRE11;Patria Escritórios;1,78 B;0,74;10,36;8,68;2,52 M;Fundo de Tijolo;0,77%
+2026-12-02;ALZR11;Alianza Trust Renda Imobiliária;1,76 B;0,92;10,22;8,98;3,94 M;Fundo de Tijolo;2,07%
+2026-12-02;RBVA11;Rio Bravo Renda Varejo;1,75 B;0,75;13,64;11,54;2,29 M;Fundo de Tijolo;-7,58%
+2026-12-02;MCLO11;Mauá Capital Logística;1,73 B;0,74;9,8;7,96;135,77 K;Outro;14,40%
+2026-12-02;GSFI11;General Shop E Outlets Do Brasil;1,66 B;0,72;2,92;2,92;151,89 K;Fundo de Tijolo;16,62%
+2026-12-02;RURA11;Itaú Asset Rural Fiagro;1,64 B;0,72;17,72;12,43;3,12 M;Outro;5,28%
+2026-12-02;VILG11;Vinci Logística;1,63 B;0,81;11,09;8,29;3,75 M;Fundo de Tijolo;2,97%
+2026-12-02;TVRI11;Tivio Renda Imobiliária Fundo De Investimento Imob;1,60 B;0,82;15,34;12,12;1,50 M;Fundo de Tijolo;-0,52%
+2026-12-02;PCIP11;Patria Crédito Imobiliário Índice De Preços Fii;1,59 B;0,73;14,9;8,19;3,70 M;Fundo de Papel;-5,25%
+2026-12-02;HFOF11;Hedge Top;1,59 B;0,77;12,67;9,95;2,78 M;Fundo de Fundos;-0,35%
+2026-12-02;MCCI11;Mauá Capital Recebíveis Imobiliários;1,58 B;0,98;13,19;11,88;7,12 M;Fundo de Papel;17,62%
+2026-12-02;RBRR11;Rbr Rendimento High Grade;1,52 B;0,67;15,62;11,36;4,45 M;Fundo de Papel;-13,10%
+2026-12-02;HGCR11;Cghg Recebíveis Imobiliários;1,51 B;0,9;13,36;12,05;3,15 M;Fundo de Papel;7,75%
+2026-12-02;SNME11;Suno Multiestratégia;1,50 B;0,94;16,54;9,69;556,16 K;Fundo Misto;8,15%
+2026-12-02;IFRI11;Itaú Fic Fi Invest Finan Infra Cdi Rf Cp;1,47 B;0,9;17,21;10,8;3,82 M;Outro;-1,68%
+2026-12-02;CPSH11;Shoppings Aaa Fdo De Inv Imob;1,41 B;0,85;14,01;10,07;2,43 M;Fundo de Tijolo;1,89%
+2026-12-02;VCJR11;Vectis Juros Real;1,40 B;0,64;17,19;12,58;3,55 M;Fundo de Papel;-2,89%
+2026-12-02;HSLG11;Hsi Logística;1,39 B;0,69;11,29;9,15;1,65 M;Fundo de Tijolo;-6,72%
+2026-12-02;PFIN11;Perfin Apollo Energia Fip Em Infraestrutura;1,39 B;0,74;51,57;6,44;1,71 M;Outro;23,19%
+2026-12-02;BDIF11;Fundo Em Infraestrutura Btg Pactual Dívida Infra;1,39 B;0,87;14,93;12,39;2,04 M;Outro;6,44%
+2026-12-02;VGIR11;Valora Re Iii;1,39 B;0,89;17,72;13,11;6,71 M;Fundo de Papel;4,19%
+2026-12-02;IFRA11;Itau Fdo Inv Cotas Fdo Incent De Inv Infr. Rf Cp;1,38 B;0,96;13,08;11,0;2,49 M;Outro;4,79%
+2026-12-02;IBBP11;Invista Brazilian Business Park Fii;1,35 B;0,91;11,92;10,29;182,30 K;Fundo Misto;-8,57%
+2026-12-02;RBRX11;Patria Plus Mult. Real Estate  - Resp. Limitada;1,34 B;0,73;16,04;12,68;2,77 M;Fundo de Fundos;-4,17%
+2026-12-02;DEVA11;Devant Recebíveis Imobiliários;1,33 B;0,15;26,7;15,01;505,40 K;Fundo de Papel;-27,62%
+2026-12-02;VGHF11;Valora Hedge;1,30 B;0,53;18,67;13,4;3,09 M;Fundo de Papel;-32,30%
+2026-12-02;VRTA11;Fator Verita;1,30 B;0,77;15,83;12,15;2,08 M;Fundo de Papel;-3,23%
+2026-12-02;PSEC11;Vbi Reits Fof;1,29 B;0,68;15,37;11,58;1,99 M;Fundo de Fundos;-13,76%
+2026-12-02;RBRY11;Rbr Private Crédito Imobiliário;1,27 B;0,77;16,66;12,99;4,47 M;Fundo de Papel;-8,72%
+2026-12-02;BROF11;Brpr Corporate Offices;1,26 B;0,51;12,12;10,43;2,02 M;Fundo de Tijolo;16,93%
+2026-12-02;GTWR11;Green Towers;1,21 B;0,76;14,21;11,52;1,19 M;Fundo de Tijolo;12,28%
+2026-12-02;BINC11;Bradesco Fic Rf Infra Cdi Créd Priv;1,15 B;0,91;15,71;9,29;2,59 M;Outro;7,45%
+2026-12-02;CPTI11;Capitânia Infra Fic Fi-Infra Rf Cp;1,14 B;0,9;17,88;12,28;2,21 M;Outro;7,40%
+2026-12-02;MCRE11;Mauá Capital Real Estate;1,08 B;0,69;18,99;12,94;3,90 M;Fundo de Papel;-12,47%
+2026-12-02;VGIP11;Valora Cri Índice De Preço;1,07 B;0,7;15,95;13,07;2,55 M;Fundo de Papel;-6,37%
+2026-12-02;BRZP11;Brz Infra Portos Fdo, Inv. Em Part. Infraestrutura;1,06 B;0,89;;;1,02 M;Outro;32,78%
+2026-12-02;XPIE11;Xp Infra Ii Fdo De Inv Part Ie;1,05 B;0,45;23,19;8,26;925,32 K;Outro;-15,30%
+2026-12-02;KORE11;Kinea Oportunidades Real Estate;1,03 B;0,59;12,46;11,7;2,32 M;Fundo de Tijolo;3,50%
+2026-12-02;JCCJ11;Jhsf Capital Jardins;1,03 B;0,68;15,79;2,38;208,46 K;Fundo de Fundos;0,70%
+2026-12-02;VGIA11;Valora Cra Fdo Inv Nas Cad Prod Agro;1,02 B;0,85;19,37;15,91;1,74 M;Outro;-
+2026-12-02;KNOX11;Knox Debt Fdo. Invest. Part. Infraestrutura;1,01 B;0,95;5,84;4,97;445,61 K;Outro;14,12%
+2026-12-02;URPR11;Urca Prime Renda;1,00 B;0,19;23,54;16,0;503,03 K;Fundo de Papel;-39,46%
+2026-12-02;BTCI11;Fii Btg Pactual Fundo De Cri;986,07 M;0,82;14,35;10,46;2,40 M;Fundo de Papel;-0,74%
+2026-12-02;DIVS11;Sparta Infra Inflação Longa Fi-Infra;970,34 M;0,89;17,1;11,7;2,14 M;Fundo de Desenvolvimento;-2,67%
+2026-12-02;BBIG11;Fii Bbig;962,57 M;0,54;12,1;10,68;1,08 M;Fundo de Tijolo;-15,50%
+2026-12-02;NMKS11;Nm Ksm Log;959,21 M;0,69;;;1,27 M;Fundo de Papel;104,77%
+2026-12-02;RBRP11;Rbr Properties;954,90 M;0,63;9,26;8,33;576,78 K;Fundo de Tijolo;4,37%
+2026-12-02;SNAG11;Suno Agro;901,38 M;0,95;16,35;11,05;2,28 M;Outro;8,72%
+2026-12-02;AQPA11;Arquipeo;896,76 M;0,81;3,25;3,25;4,60 M;Fundo de Tijolo;1,04%
+2026-12-02;KNDI11;Kinea Estrategia Infra;895,00 M;0,89;15,79;8,15;1,48 M;Outro;1,96%
+2026-12-02;BPML11;Btg Pactual Shoppings;883,92 M;0,76;12,27;8,35;703,21 K;Fundo de Tijolo;27,50%
+2026-12-02;VINO11;Vinci Offices;813,41 M;0,41;12,89;9,98;353,57 K;Fundo de Tijolo;-14,04%
+2026-12-02;RZAK11;Riza Akin;774,46 M;0,78;18,81;14,98;1,38 M;Fundo de Papel;-2,06%
+2026-12-02;BTRU11;Hsi Renda Imobiliária;769,71 M;1,0;11,22;11,22;240,28 K;Fundo Misto;-2,02%
+2026-12-02;RECT11;Fii Rec Renda Imobiliária;766,95 M;0,36;16,67;11,2;358,44 K;Outro;4,45%
+2026-12-02;XPCI11;Xp Credito Imobiliário;763,23 M;0,85;14,13;12,51;2,08 M;Fundo de Papel;5,18%
+2026-12-02;RVBI11;Vbi Reits Fof (Old);760,04 M;0,81;;11,14;1,18 M;Fundo de Fundos;1,41%
+2026-12-02;HABT11;Habitat Ii;754,24 M;0,65;18,73;14,84;1,06 M;Fundo de Papel;0,21%
+2026-12-02;IVBP11;Invista Business Park;751,38 M;1,14;1,92;1,92;230,00 K;Fundo de Tijolo;0,43%
+2026-12-02;FATN11;Athena I;742,14 M;0,81;12,07;10,39;2,14 M;Fundo de Tijolo;5,76%
+2026-12-02;ICDI11;Itaú Crédito Imobiliário Cdi;740,11 M;0,94;9,71;9,71;159,00 K;Outro;-4,31%
+2026-12-02;VIGT11;Vinci Energia;726,94 M;0,6;6,14;8,4;593,02 K;Outro;29,17%
+2026-12-02;CCME11;Canuma Capital Multiestratégia;718,84 M;0,82;11,92;8,3;231,94 K;Fundo Misto;12,13%
+2026-12-02;CPOF11;Capitânia Office Fii - Fdo De Inv Imob;707,03 M;0,95;6,23;7,3;14,67 M;Fundo Misto;18,94%
+2026-12-02;RCRB11;Rio Bravo Renda Corporativa;702,03 M;0,67;10,84;7,25;943,76 K;Fundo de Tijolo;8,96%
+2026-12-02;BTAL11;Btg Pactual Agro Logística;683,65 M;0,68;15,26;10,64;603,16 K;Fundo de Tijolo;12,25%
+2026-12-02;PQDP11;Parque Dom Pedro Shopping Center;675,98 M;0,91;8,76;9,07;796,57 K;Fundo de Tijolo;4,54%
+2026-12-02;CPUR11;Classe Única Do Capitânia Hbc Renda Urbana;669,12 M;1,05;10,89;9,33;3,60 M;Outro;6,39%
+2026-12-02;JSAF11;Js Ativos Financeiros;668,67 M;0,76;14,72;10,68;2,41 M;Fundo de Papel;1,72%
+2026-12-02;MFII11;Mérito Desenvolvimento Imobiliário;660,47 M;0,29;30,14;13,8;310,90 K;Fundo de Desenvolvimento;-56,21%
+2026-12-02;RZAG11;Fdo Inv Cadeias Prod Agro Riza Agro;646,91 M;0,81;19,44;12,78;1,35 M;Outro;0,65%
+2026-12-02;FZDB11;051 Agro Faziii Fdo Inv Nas Cad Prod Agro;645,24 M;0,89;2,48;3,32;757,36 K;Fundo Misto;15,84%
+2026-12-02;SHPH11;Shopping Pátio Higienópolis;630,98 M;0,9;6,94;6,33;116,81 K;Fundo de Tijolo;10,10%
+2026-12-02;RBRL11;Rbr Log;620,73 M;0,76;12,12;9,73;1,60 M;Fundo de Tijolo;-8,80%
+2026-12-02;TJKB11;Tjk Renda Imobiliária;599,91 M;0,89;13,84;10,43;1,99 M;Outro;11,52%
+2026-12-02;CPLG11;Capitânia Logística Fii;596,17 M;1,04;15,27;6,24;558,04 K;Fundo Misto;0,36%
+2026-12-02;TRBL11;Fdo De Invest Imob Tellus Rio Bravo Renda Logistic;592,28 M;0,55;22,3;9,77;525,67 K;Fundo de Tijolo;-23,27%
+2026-12-02;KFOF11;Kinea Fii;584,44 M;0,88;13,08;10,28;1,48 M;Fundo de Fundos;-0,70%
+2026-12-02;BCRI11;Banestes Recebíveis Imobiliários;525,24 M;0,58;18,3;13,62;461,84 K;Fundo de Papel;-10,76%
+2026-12-02;ABCP11;Grand Plaza Shopping;521,75 M;0,6;10,61;8,74;116,77 K;Fundo de Tijolo;-3,82%
+2026-12-02;TRXB11;Trx Real Estate Ii;519,97 M;1,84;14,49;12,08;28,02 M;Fundo de Desenvolvimento;50,47%
+2026-12-02;ITRI11;Itaú Total Return Fii;515,01 M;0,86;14,59;10,47;1,37 M;Fundo Misto;3,25%
+2026-12-02;ADSH11;Ad Shopping Fundo De Investimento Imobiliário;506,09 M;1,06;2,12;2,12;2,28 M;Fundo Misto;8,71%
+2026-12-02;AFHI11;Af Invest Cri;503,34 M;0,97;12,97;12,07;1,55 M;Fundo de Papel;10,92%
+2026-12-02;BODB11;Bocaina Infra;500,30 M;0,91;15,87;10,07;1,52 M;Outro;14,10%
+2026-12-02;TEPP11;Tellus Properties;493,25 M;0,73;17,26;9,58;1,96 M;Fundo de Tijolo;-9,50%
+2026-12-02;VPPR11;V2 Prime Properties;483,00 M;0,81;;7,55;620,28 K;Fundo Misto;72,83%
+2026-12-02;RINV11;Real Investor;480,36 M;1,03;13,83;10,76;1,13 M;Outro;7,46%
+2026-12-02;INLG11;Inter Logístico Fii;479,59 M;0,56;12,44;9,85;254,70 K;Fundo de Tijolo;-10,39%
+2026-12-02;HREC11;Hedge Recebíveis;463,38 M;0,91;13,29;11,73;671,58 K;Fundo de Papel;13,10%
+2026-12-02;TOPP11;Rbr Top Offices Fii;460,39 M;0,59;15,08;7,76;536,60 K;Fundo de Tijolo;-2,76%
+2026-12-02;VCRA11;Vectis Datagro Cr Agr;458,87 M;0,47;23,32;14,46;494,00 K;Outro;-5,78%
+2026-12-02;JMBI11;Jivemaua Bossanova;446,26 M;0,68;20,0;9,31;950,73 K;Outro;-0,88%
+2026-12-02;JASC11;Jasc Renda Varejo;441,09 M;0,92;8,19;5,56;452,27 K;Fundo de Tijolo;15,98%
+2026-12-02;XPCA11;Xp Crédito Agrícola;437,74 M;0,69;18,56;14,82;691,22 K;Outro;-2,05%
+2026-12-02;CACR11;Cartesia Recebíveis Imobiliários;432,38 M;0,1;68,42;16,65;168,57 K;Fundo de Papel;-85,57%
+2026-12-02;FCFL11;Campus Faria Lima;431,37 M;0,93;9,65;8,45;163,89 K;Fundo de Tijolo;-0,58%
+2026-12-02;ENDD11;Endurance Debt;429,77 M;1,04;9,94;7,14;305,82 K;Outro;14,90%
+2026-12-02;VRTM11;Fator Verità Multiestratégia;429,24 M;0,57;20,66;9,39;339,82 K;Outro;-10,07%
+2026-12-02;RZAT11;Riza Arctium Real Estate;426,76 M;0,77;18,34;14,17;679,12 K;Fundo de Tijolo;4,84%
+2026-12-02;CLIN11;Clave Índices De Preços;425,37 M;0,86;14,17;9,64;611,91 K;Fundo de Papel;12,85%
+2026-12-02;HTMX11;Fii Hotel Maxinvest;422,51 M;0,9;12,19;9,82;326,17 K;Fundo de Tijolo;3,46%
+2026-12-02;FGAA11;Fg Agro Fdo De Invest;417,87 M;0,84;17,17;15,43;888,76 K;Outro;4,74%
+2026-12-02;AZIN11;Az Quest Infra-Yield Ii Fip-Ie;416,20 M;0,98;17,54;12,76;1,02 M;Outro;11,98%
+2026-12-02;FIIB11;Industrial Do Brasil;407,34 M;0,7;8,79;8,64;161,78 K;Fundo de Tijolo;-4,65%
+2026-12-02;SNCI11;Suno Recebíveis Imobiliários;404,00 M;0,83;15,09;11,2;436,48 K;Fundo de Papel;10,46%
+2026-12-02;PPEI11;Prisma Proton Energia;396,40 M;0,93;18,68;9,32;209,49 K;Outro;19,25%
+2026-12-02;PREE11;Sparta Infra Estrategico Fund De Invest;390,88 M;0,95;10,31;10,31;776,04 K;Fundo de Papel;-0,69%
+2026-12-02;LASC11;Legatus Shoppings;387,55 M;0,81;7,47;8,66;119,86 K;Fundo de Tijolo;14,71%
+2026-12-02;BDIV11;Btg Pactual Infraestrutura Dividendos;386,49 M;0,96;39,28;17,96;261,18 K;Outro;25,41%
+2026-12-02;ICRI11;Itaú Crédito Imobiliário Ipca;385,58 M;0,83;15,02;12,62;763,26 K;Fundo de Papel;11,48%
+2026-12-02;CXCO11;Caixa Imóveis Corporativos;381,53 M;0,75;12,53;11,11;187,52 K;Fundo de Tijolo;31,52%
+2026-12-02;BTRA11;Btg Pactual Terras Agrícolas;381,04 M;0,56;16,67;8,39;258,84 K;Outro;24,17%
+2026-12-02;BBGO11;Bb Fundo De Invest De Crédito Fiagro;377,98 M;0,64;16,72;12,91;240,85 K;Outro;8,36%
+2026-12-02;LIFE11;Life Capital;377,28 M;0,65;22,9;14,95;670,80 K;Outro;-6,51%
+2026-12-02;NEWL11;Newport Logística;369,94 M;0,79;11,55;11,13;162,34 K;Fundo de Tijolo;12,54%
+2026-12-02;AIEC11;Autonomy Edifícios Corporativos;365,33 M;0,96;5,94;12,22;1,56 M;Fundo de Tijolo;52,25%
+2026-12-02;PLAG11;Vbi Agro;362,00 M;0,92;12,37;10,78;147,49 K;Fundo Misto;42,97%
+2026-12-02;AZPL11;Az Quest Panorama Logística Fii;361,97 M;0,88;12,06;10,21;612,61 K;Fundo Misto;11,45%
+2026-12-02;PORD11;Polo Recebíveis Imobiliários Ii;356,11 M;0,82;14,99;13,18;766,19 K;Fundo de Papel;13,95%
+2026-12-02;AJFI11;Aj Malls;350,48 M;0,8;7,84;6,72;301,64 K;Fundo de Tijolo;15,97%
+2026-12-02;CYCR11;Cyrela Crédito;346,12 M;0,85;15,78;12,17;1,02 M;Fundo de Papel;10,26%
+2026-12-02;XPIN11;Invista Industrial;344,54 M;0,6;22,4;9,98;721,70 K;Fundo de Tijolo;-57,13%
+2026-12-02;RPRI11;Rbr Premium Recebíveis Imobiliários;344,39 M;0,64;16,03;13,24;841,49 K;Fundo de Papel;-7,46%
+2026-12-02;BCIA11;Bradesco Carteira Imobiliária Ativa;343,56 M;0,87;12,99;10,22;527,47 K;Fundo de Fundos;4,07%
+2026-12-02;KCRE11;Kinea Creditas;340,52 M;0,85;14,02;11,79;481,92 K;Fundo de Papel;8,40%
+2026-12-02;MANA11;Manatí Capital Hedge Fund;339,47 M;0,93;16,37;12,34;1,48 M;Outro;11,41%
+2026-12-02;OUJP11;Ourinvest Jpp;323,66 M;0,57;25,51;13,67;528,58 K;Fundo de Papel;-9,69%
+2026-12-02;NSLU11;Hospital Nossa Senhora De Lourdes;323,10 M;0,73;13,69;10,07;149,23 K;Fundo de Tijolo;7,26%
+2026-12-02;XPSF11;Xp Selection Fundo De Fundos;313,07 M;0,82;14,21;11,42;651,78 K;Fundo de Fundos;7,49%
+2026-12-02;EGAF11;Ecoagro I Fdo Inv Cadeias Prod Agroind;308,41 M;0,77;21,34;16,27;836,10 K;Outro;-4,09%
+2026-12-02;SNFF11;Sunofofi - Fii;307,18 M;0,97;11,32;9,76;356,26 K;Fundo de Fundos;19,70%
+2026-12-02;SPMO11;Fii Supremo;306,25 M;0,71;;;162,96 K;Fundo Misto;-
+2026-12-02;TRXY11;Trx Hedge Fund;304,08 M;0,75;21,09;7,99;220,79 K;Outro;-14,68%
+2026-12-02;HDOF11;Hedge Desenvolvimento Logístico;298,75 M;0,85;;;1,11 M;Fundo de Desenvolvimento;-21,05%
+2026-12-02;INHF11;Fii Inhf;297,55 M;0,87;16,11;16,11;429,50 K;Fundo de Papel;-15,71%
+2026-12-02;SAPI11;Santander Papéis Imobiliários;296,53 M;0,78;17,78;9,76;311,77 K;Fundo de Papel;5,93%
+2026-12-02;VGRI11;Valora Renda Imob Fundo De Inves Imob;294,41 M;0,61;20,06;17,45;232,93 K;Fundo de Tijolo;-20,98%
+2026-12-02;VVRI11;V2 Renda Imobiliária Fdo De Inv Imob;285,09 M;0,92;3,87;10,81;185,73 K;Outro;-1,00%
+2026-12-02;BPFF11;Brasil Plural Absoluto;279,19 M;0,86;;10,79;305,22 K;Fundo de Fundos;-1,83%
+2026-12-02;WHGR11;Whg Real Estate;276,06 M;0,87;15,4;11,65;351,11 K;Fundo Misto;1,43%
+2026-12-02;CJCT11;Cidade Jardim Continental Tower;266,03 M;0,99;4,09;2,67;365,99 K;Fundo de Tijolo;32,95%
+2026-12-02;VXXV11;Vx Xvi;265,43 M;1,6;;5,49;20,82 M;Fundo de Desenvolvimento;20,79%
+2026-12-02;GAME11;Guardian Multiestratégia I;265,00 M;0,88;14,51;10,81;237,38 K;Fundo de Papel;8,61%
+2026-12-02;BBFO11;Bb Fundo De Fundos;258,00 M;0,92;17,74;11,44;296,56 K;Fundo de Fundos;12,18%
+2026-12-02;BODI11;Bocaina Infra Cdi Fic Fi Infra Rf;253,45 M;1,03;10,7;10,7;777,51 K;Outro;7,87%
+2026-12-02;RDIV11;Rbr Desenvolvimento Iv;250,45 M;0,89;;;386,79 K;Fundo de Papel;-
+2026-12-02;ALZC11;Fii Alianzac;244,40 M;0,74;18,43;13,7;228,46 K;Fundo de Papel;-2,28%
+2026-12-02;HGBL11;Hedge Brasil Logístico Ind Fund Inv Imob Resp Lim;243,95 M;0,94;10,06;12,52;879,60 K;Fundo de Tijolo;8,06%
+2026-12-02;GRUL11;Icatu Vanguarda Gru Logístico;239,71 M;0,81;12,26;9,26;250,57 K;Fundo de Tijolo;6,24%
+2026-12-02;CRAA11;Sparta Fiagro Fdo Inv Nas Cad Prod Agro;239,32 M;0,84;16,29;13,33;582,36 K;Outro;3,32%
+2026-12-02;XPID11;Xp Infra Debêntures;232,28 M;0,66;18,17;13,11;363,20 K;Outro;19,83%
+2026-12-02;HSAF11;Hsi Ativos Financeiros;224,17 M;0,83;15,52;13,3;424,24 K;Fundo de Papel;11,31%
+2026-12-02;HOFC11;Hedge Office Income;219,63 M;0,53;;8,18;708,89 K;Fundo de Tijolo;9,63%
+2026-12-02;RZLC11;Riza Lecci;218,98 M;0,99;14,25;4,99;704,58 K;Fundo de Papel;15,42%
+2026-12-02;RBFM11;Rio Bravo Multiestratégia Fii;217,65 M;0,79;13,0;13,0;323,79 K;Fundo Misto;-3,79%
+2026-12-02;CXAG11;Caixa Agências;216,36 M;0,69;13,22;11,29;220,22 K;Fundo de Tijolo;9,86%
+2026-12-02;CNES11;Cenesp;215,37 M;0,23;4,04;4,88;252,13 K;Fundo de Tijolo;-20,43%
+2026-12-02;RBRK11;Rbr Prime Offices;211,33 M;0,92;;;4,79 M;Fundo de Tijolo;-1,36%
+2026-12-02;JSCR11;Js Recebíveis Imobiliários;209,57 M;0,82;14,93;10,04;405,87 K;Fundo de Papel;11,99%
+2026-12-02;AAZQ11;Az Quest Fiagro;208,34 M;0,61;18,17;16,41;501,92 K;Outro;-24,57%
+2026-12-02;JGPX11;Jgp Crédito;205,08 M;0,57;19,54;14,43;188,39 K;Outro;-4,21%
+2026-12-02;FIGS11;General Shopping Fundo De Investimento;200,10 M;0,68;12,13;9,0;188,14 K;Fundo de Tijolo;12,51%
+2026-12-02;ZAGH11;Zagros Multiestratégia Fii;199,35 M;0,71;10,48;12,46;258,10 K;Fundo Misto;-36,44%
+2026-12-02;CPTR11;Capitania Agro Strategies;197,65 M;0,67;19,82;12,6;186,33 K;Outro;5,21%
+2026-12-02;HBCR11;Hbc Renda Urbana;197,23 M;1,17;5,71;9,74;34,21 M;Fundo Misto;18,97%
+2026-12-02;BLMG11;Bluemacaw Logística;195,80 M;0,64;16,96;11,59;139,14 K;Fundo de Tijolo;-2,27%
+2026-12-02;VCRI11;Vinci Credit;195,14 M;0,72;16,25;12,92;267,49 K;Fundo de Papel;12,96%
+2026-12-02;BLCA11;Bluemacaw Catuaí Triple A;191,54 M;0,78;10,46;8,61;540,95 K;Fundo Misto;14,46%
+2026-12-02;RBHG11;Rio Bravo Crédito Imobiliário High Grade;189,27 M;0,58;18,72;13,96;387,46 K;Fundo de Papel;-4,05%
+2026-12-02;MIDW11;Fii Midw;189,17 M;1,1;1,84;1,84;7,44 M;Fundo de Tijolo;12,02%
+2026-12-02;BIDB11;Inter Fi-Infra;188,73 M;0,93;17,14;13,55;208,70 K;Outro;8,33%
+2026-12-02;VVMR11;Fii Multi Renda Urbana;187,67 M;1,17;0,26;6,11;164,64 K;Fundo Misto;20,30%
+2026-12-02;AGRX11;Exes Araguaia;187,37 M;0,73;19,21;12,58;208,04 K;Outro;11,76%
+2026-12-02;VVCR11;V2 Recebíveis Imobiliários;186,71 M;0,82;14,61;11,59;105,15 K;Fundo de Papel;2,31%
+2026-12-02;BCDI11;Btg Pactual Dívida Infr Cdi Fic De Fi Inf Rf Cp Rl;186,56 M;0,86;5,59;5,59;831,58 K;Outro;-12,07%
+2026-12-02;FIIP11;Rb Capital Renda I;185,90 M;0,65;12,95;9,84;546,01 K;Fundo de Tijolo;-14,46%
+2026-12-02;KIVO11;Kilima Volkano Recebíveis Imobiliários;185,66 M;0,62;20,98;15,63;412,75 K;Fundo de Papel;0,19%
+2026-12-02;VINF11;Vinland Infraestrutura Fi Fif Debentures Infra;185,50 M;0,83;17,24;3,39;272,63 K;Outro;-0,24%
+2026-12-02;SPXS11;Spx Real Estate Multiestratégia;184,51 M;0,79;16,38;10,73;357,98 K;Outro;-0,82%
+2026-12-02;FIIP11B;Rb Capital Renda I (Old);184,00 M;0,81;;9,98;598,24 K;Fundo de Tijolo;-4,27%
+2026-12-02;BRFT11;Bradesco Farmtech;182,51 M;;15,89;12,33;146,23 K;Fundo de Papel;-17,67%
+2026-12-02;RBHY11;Rio Bravo Crédito Imobiliário High Yield;177,64 M;0,56;22,78;14,71;285,18 K;Fundo de Papel;-17,87%
+2026-12-02;COPN11;Copérnico Fip Infra;175,95 M;0,47;;0,66;323,72 K;Outro;-3,02%
+2026-12-02;PLCR11;Plural Recebíveis;175,91 M;0,94;;11,98;612,26 K;Fundo de Papel;12,63%
+2026-12-02;ARRI11;Átrio Reit Recebíveis Imobiliários;174,37 M;0,36;26,97;14,62;125,77 K;Fundo de Papel;-45,71%
+2026-12-02;SNFZ11;Suno Fazendas Fiagro – Imobiliário;173,39 M;0,91;13,22;6,11;206,44 K;Outro;3,53%
+2026-12-02;BTML11;Barra Malls Fundo De Investimento Imobiliário;165,54 M;0,54;16,58;11,34;11,66 M;Fundo de Tijolo;1,46%
+2026-12-02;SEQR11;Sequoia Iii Renda Imobiliária;162,00 M;0,57;12,66;12,18;138,05 K;Outro;23,87%
+2026-12-02;EURO11;Europar;161,82 M;0,76;8,72;9,27;129,41 K;Fundo de Tijolo;9,43%
+2026-12-02;BSLT11;Permuta Financeira Lote5;154,78 M;0,63;;;127,99 K;Fundo de Tijolo;-14,18%
+2026-12-02;BTAG11;Btg Pactual Crédito Agrícola Fiagro;153,86 M;0,87;17,11;11,94;299,67 K;Outro;4,83%
+2026-12-02;FYTO11;Nch Brasil Recebíveis Imobiliários;153,39 M;0,74;16,3;14,05;136,94 K;Fundo de Papel;7,07%
+2026-12-02;NCHB11;Nch Brasil Recebíveis Imobiliários (Old);148,98 M;0,82;;11,77;109,74 K;Fundo de Papel;-6,67%
+2026-12-02;OUFF11;Ourinvest;142,52 M;0,78;;10,19;264,30 K;Fundo de Fundos;-6,49%
+2026-12-02;PMIS11;Paramis Hedge Fund;137,51 M;0,75;16,25;13,72;234,20 K;Outro;4,04%
+2026-12-02;GCRA11;Galápagos Recebíveis Do Agronegócio;137,11 M;0,58;17,88;14,93;186,48 K;Outro;5,33%
+2026-12-02;EXES11;Exes;136,23 M;0,98;16,51;10,62;479,31 K;Fundo de Papel;17,54%
+2026-12-02;GCRI11;Galapagos Recebíveis Imobiliários;134,14 M;0,67;16,63;14,26;287,81 K;Fundo de Papel;13,47%
+2026-12-02;RIFF11;Riff Fi-Infra;131,61 M;0,77;14,24;7,92;444,33 K;Outro;3,70%
+2026-12-02;BIPD11;Brio Real Estate Iv Fii;120,17 M;0,9;3,52;4,82;155,08 K;Fundo Misto;2,14%
+2026-12-02;WTSP11;Ourinvest Re I;117,54 M;0,63;9,68;9,68;514,11 K;Fundo de Tijolo;33,20%
+2026-12-02;ALZM11;Alianza Multiestratégia;113,20 M;0,86;;9,55;205,61 K;Fundo de Fundos;-9,60%
+2026-12-02;SPDE11;Whg Finvest Sp Realty;106,35 M;0,61;76,15;4,47;138,33 K;Fundo de Desenvolvimento;12,57%
+2026-12-02;SMRE11;Smart Real Estate;102,42 M;0,55;21,48;12,08;433,73 K;Outro;3,25%
+2026-12-02;NUIF11;Nu Fi-Infra;102,36 M;0,87;8,48;9,26;106,66 K;Outro;2,15%
+2026-12-02;DVLP11;Speciale Real Estate Development;100,34 M;1,0;0,36;0,36;242,61 K;Fundo de Tijolo;-2,86%
+2026-12-02;IAAG11;Inter Amerra - Fiagro;99,53 M;0,67;20,83;11,59;191,51 K;Outro;-0,46%
+2026-12-02;VIUR11;Vinci Imóveis Urbanos;97,96 M;0,65;12,48;11,11;102,86 K;Fundo Misto;-54,16%
+2026-12-02;SUIN11;Sulamérica Infra Cdi Fi Fif Infra Renda Fixa;96,48 M;0,8;15,3;2,33;159,66 K;Outro;-13,89%
+2026-12-02;KOPA11;Kinea Oportunidades Agro I;81,64 M;0,82;44,63;10,5;117,00 K;Outro;4,51%
+2026-12-02;GRAV11;Gravataí Shopping;75,00 M;1,28;;;359,88 K;Fundo de Tijolo;4,11%
+2026-12-02;LKDV11;Development V1;74,47 M;0,99;;;277,60 K;Fundo de Papel;10,46%
+2026-12-02;RBIF11;Rio Bravo Esg;71,24 M;0,67;12,91;9,8;251,69 K;Outro;-100,00%
+2026-12-02;NEWU11;Newport Renda Urbana;71,24 M;1,21;5,97;1,61;155,13 K;Fundo de Tijolo;14,51%
+2026-12-02;VCTH11;Vera Cruz Three;67,52 M;1,07;;;131,37 K;Fundo de Papel;-2,90%
+2026-12-02;CPFF11;Capitânia Reit Fof;67,46 M;1,12;;8,51;4,78 M;Fundo de Fundos;8,93%
+2026-12-02;SNID11;Suno Infra Debêntures Infra Renda Fixa Cp;67,37 M;1,02;15,05;11,98;101,35 K;Outro;0,53%
+2026-12-02;KDOL11;Kinea Agro Income Usd Fiagro;66,52 M;0,9;5,84;3,18;157,68 K;Outro;0,66%
+2026-12-02;CCVA11;Canuma Capital Renda Varejo;66,25 M;0,83;14,65;14,65;175,12 K;Outro;22,20%
+2026-12-02;TMPS11;Itaú Tempus;65,32 M;0,95;16,27;9,37;653,05 K;Outro;16,19%
+2026-12-02;ITIT11;Inter Teve Indice De Tijolo;63,65 M;0,8;13,1;9,2;167,84 K;Fundo de Fundos;-7,09%
+2026-12-02;AERO11;Hco Opps Aero I;60,76 M;1,03;;;940,42 K;Fundo de Tijolo;1,00%
+2026-12-02;ICNE11;Ícone Fii;57,86 M;1,03;24,28;22,51;1,42 M;Fundo de Desenvolvimento;1,84%
+2026-12-02;DVLT11;Fii Dvlt;53,25 M;1,0;0,5;0,5;165,57 K;Fundo de Desenvolvimento;1,35%
+2026-12-02;VVDI11;V2 Recebíveis Cdi;50,27 M;0,99;4,03;4,03;147,83 K;Fundo de Papel;3,84%
+2026-12-02;VANG11;Vang Infra;48,27 M;1,02;10,14;8,48;1,29 M;Outro;7,51%
+2026-12-02;OXRL11;Fii Oxrl;47,71 M;1,36;7,07;0,76;1,60 M;Fundo Misto;4,72%
+2026-12-02;EMET11;Emet Multiestratégia Fii;45,55 M;1,03;13,95;5,8;542,52 K;Fundo Misto;3,99%
+2026-12-02;VALO11;Valora Deb Inc Fic Fdo Inc Inv Infra Rf;42,05 M;1,13;9,73;4,5;200,07 K;Fundo de Papel;13,09%
+2026-12-02;ROCA11;Ceres Renda Agro;41,82 M;1,0;;;101,48 K;Outro;4,70%
+2026-12-02;ASRF11;Asa Retrofits I Fundo De Investimento Imobiliário;37,83 M;1,3;;;171,41 K;Fundo de Desenvolvimento;11,99%
+2026-12-02;REME11;Rb Multiestratégia Imobiliária;36,38 M;1,03;10,66;10,66;708,79 K;Fundo de Fundos;28,28%
+2026-12-02;BMLT11;Permuta Financeira Lote5;33,04 M;0,95;;;121,47 K;Fundo de Tijolo;3,84%
+2026-12-02;VGII11;Fii Vgii;32,27 M;1,03;3,93;2,86;1,86 M;Fundo de Papel;-3,32%
+2026-12-02;PNPR11;Panorama Properties;30,94 M;1,43;8,31;1,16;2,25 M;Fundo de Desenvolvimento;17,26%
+2026-12-02;ERCR11;Estoque Residencial E Comercial Rj;21,90 M;0,36;;5,97;1,64 M;Fundo de Tijolo;0,75%
+2026-12-02;NAUI11;Ten Desenvolvimento;21,71 M;2,35;;;218,46 K;Fundo de Tijolo;-10,55%
